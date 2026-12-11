@@ -77,8 +77,7 @@ export const Project = ({ isSwedish }) => {
               date: '2022 - 2026',
               role: 'BIM- och datasamordning',
               description: [
-                'Ansvar för BIM-samordning, modellering och datastruktur i ett komplext infrastrukturprojekt omfattande dubbelspår i tunnel genom Varberg, ny station och godsbangård. Arbetet inkluderade utveckling, strukturering och förvaltning av objektbibliotek samt säkerställande av korrekt och konsekvent modellinformation mellan flera teknikområden.',
-                'Särskilt fokus låg på hantering av detaljerade och komplexa metadata, både på filnivå och objektnivå, där varje 3D-objekt strukturerades med tydliga attribut för att möjliggöra spårbarhet, kvalitetssäkring, leverans/statusuppföljning och effektiv informationsutväxling. Detta skapade förutsättningar för robust samordning, tillförlitliga modeller och minimerade kollisioner i projekterings- och leveransskeden.'
+                "Jag arbetade med BIM- och datasamordning i Projekt Slussen i Stockholm. I uppdraget ingick bland annat att samordna underlag för disciplinerna VA och ledningssamordning inför delgivning."
               ]
             },
             {
@@ -220,8 +219,7 @@ export const Project = ({ isSwedish }) => {
               date: '2022 - 2026',
               role: 'BIM and Data Coordination',
               description: [
-                'Responsible for BIM coordination, modeling, and data structure in a complex infrastructure project including twin-track rail in tunnel through Varberg, a new station, and a freight yard. The work included developing, structuring, and maintaining object libraries, while ensuring correct and consistent model information across multiple disciplines.',
-                'A key focus was handling detailed and complex metadata at both file and object level, where each 3D object was structured with clear attributes to enable traceability, quality assurance, delivery/status follow-up, and efficient information exchange. This created the conditions for robust coordination, reliable models, and minimized clashes during design and delivery stages.'
+                "I worked on BIM and data coordination for the Slussen redevelopment project in Stockholm. My work included coordinating documents for issue across the water and wastewater and utility coordination disciplines."
               ]
             },
             {
